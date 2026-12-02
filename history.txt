@@ -1,0 +1,544 @@
+    1  git commit -m "Adding 2 files"
+    2  git push -u origin main
+    3  git remote add origin git@github.com:Alice-in-AI/devopsCA1.git
+    4  git status
+    5  ls
+    6  git add .
+    7  git status
+    8  git init
+    9  ls
+   10  cd
+   11  ls
+   12  ca ca1q1
+   13  cd ca1q1
+   14  ls
+   15  cd  CA1-MONDAY
+   16  LS
+   17  gh repo view
+   18  git init
+   19  git add runme.txt
+   20  git commit -m "adding runme"
+   21  cd ..
+   22  mkdir ca1q2
+   23  cd ca1q2
+   24  git remote origin git@github.com:pearse1104/CA1-MONDAY.git
+   25  git remote -v
+   26  gh repo clone pearse1104/X00228770
+   27  ls
+   28  cd X00228770
+   29  ls
+   30  git switch -c ca1branch
+   31  ls
+   32  cd ca1q1
+   33  cd ..
+   34  cd ca1q1
+   35  cd ..
+   36  cd ca1q1
+   37  git status
+   38  gh auth login
+   39  git status
+   40  git remote add origin git@github.com:pearse1104/CA1-MONDAY.git
+   41  git remote add git@github.com:pearse1104/CA1-MONDAY.git
+   42  gh repo clone Alice-in-AI/lab9
+   43  cd lab9
+   44  git status
+   45  git remote -v
+   46  gh label create EPIC
+   47  gh issue create --title "do lab9" --label EPIC --body ""
+   48  gh issue create --title "create validate-data script"  --label enhancement --assignee "@me" --body ""
+   49  ls
+   50  cd lab9
+   51  git status
+   52  nano validate-data.py
+   53  python3 validate-data.py
+   54  nano validate-data.py
+   55  python3 validate-data.py Alice 1234567899
+   56  python3 validate-data.py Alice 0871234567
+   57  python3 validate-data.py Supercalifragilisticexpialidocious 0871234567
+   58  python3 validate-data.py Alice 087123456789
+   59  python3 validate-data.py "Alice Brennan" "0871234567"
+   60  python3 validate-data.py "Alice Brennan" "08712345678"
+   61  python3 validate-data.py "Alice Brennan ABC" "0871234567"
+   62  git issue create
+   63  gh issue create
+   64  gh issue edit 3 --add-label enhancement --add-assignee @me
+   65  gh issue view 3
+   66  mkdir -p .github/workflows
+   67  nano .github/workflows/basictests.yml
+   68  cat basictests.yml
+   69  nano .github/workflows/basictests.yml
+   70  cat .github/workflows/basictests.yml
+   71  gt status
+   72  git status
+   73  git add .
+   74  git commit -m "Adding validation and yaml files"
+   75  git push -u origin main
+   76  gh issue list
+   77  gh issue close 1
+   78  gh issue close 2
+   79  gh issue close 3
+   80  gh issue create --title "create project view" --label enhancement --assignee @me --body ""
+   81  gh project create --owner @me --title lab9
+   82  gh auth refresh -s project,read:project
+   83  gh project create --owner @me --title lab9
+   84  gh issue create --title "new test branch" --label enhancement --assignee @me --body ""
+   85  git issue view 5
+   86  gh issue view 5
+   87  git checkout -b test
+   88  git branch
+   89  nano validate-data.py
+   90  git status
+   91  git add validate-data.py
+   92  git commit -m "adding validate-data.py"
+   93  git push -u origin test
+   94  cd lab9
+   95  nano .github/workflows/basictests.yml
+   96  git status
+   97  git add .github/workflows/basictests.yml
+   98  git commit -m "added testing for test branch"
+   99  git push -u origin test
+  100  git branch
+  101  history > history.txt
+  102  nano history.txt
+  103  history | grep lab9
+  104  history | tail -n +448 > history.txt
+  105  cat history.txt
+  106  git checkout main
+  107  git add history.txt
+  108  git commit -m "lab9 history"
+  109  git push -u origin main
+  110  git checkout test
+  111  git cherry-pick 068067a
+  112  git push origin test
+  113  git checkout main
+  114  git revert --no-edit 068067a
+  115  git push origin main
+  116  git checkout test
+  117  git checkout main
+  118  git merge test
+  119  git push origin main
+  120  gh issue close 4
+  121  gh issue close 5
+  122  ls -l
+  123  rm sunday
+  124  rm -r sunday
+  125  rm -rf sunday
+  126  ls -l
+  127  mkdir && cd dojo
+  128  mkdir dojo && cd dojo
+  129  gh repo create dojo --private 
+  130  git init
+  131  git branch -M main
+  132  git remote add origin git@github.com:Alice-in-AI/dojo.git
+  133  git status
+  134  git remote -v
+  135  ls
+  136  mkdir lab10
+  137  cd lab10
+  138  tar xvf doc.tar
+  139  cd docker-bash
+  140  ls
+  141  cat dockerfile
+  142  docker build -t bash .
+  143  docker run -t bash
+  144  cd ..
+  145  ls
+  146  cd docker-your-bash
+  147  ls
+  148  cd ..
+  149  cd docker-bash
+  150  ls
+  151  nano dockerfile
+  152  cd ..
+  153  cd  docker-your-bash
+  154  nano dockerfile
+  155  docker build -f dockerfile -t ur-bash image .
+  156  docker build -f dockerfile -t ur-bash-image .
+  157  docker images
+  158  cd ..
+  159  ls
+  160  cd docker-py2test
+  161  ls
+  162  cat dockerfile
+  163  docker build -f dockerfile -t py2test image .
+  164  docker build -f dockerfile -t py2test .
+  165  docker run --name py2test py2test
+  166  docker ps -a
+  167  ls
+  168  nano dockerfile
+  169  cd docker-py3test
+  170  cd ..
+  171  cd  docker-py3test
+  172  la
+  173  nano dockerfile
+  174  docker built -f dockerfile -t py3test . 
+  175  docker build -f dockerfile -t py2test .
+  176  docker --run py3test py3test
+  177  docker run --name py3test py3test 
+  178  ls
+  179  docker images
+  180  docker build -f dockerfile -t py3test .
+  181  docker run --name py3test py3test
+  182  cd ..
+  183  la
+  184  ls
+  185  gh repo create inventory-submission --public
+  186  mkdir inventory-submission
+  187  cd inventory-submission
+  188  git init -b main
+  189  git remote add origin git@github.com:Alice-in-AI/inventory-submission.git
+  190  git status
+  191  git remote -v
+  192  ls
+  193  gh repo clone Alice-Brennan/inventory-system
+  194  ls
+  195  cp inventory-system/app.py inventory-system/config.txt inventory-submission
+  196  cd inventory-submission
+  197  ls
+  198  git status
+  199  git switch feature-stock
+  200  git branch -c feature-stock
+  201  git branch feature-stock
+  202  git switch -c feature-stock
+  203  nano app.py
+  204  git add app.py
+  205  git commit -m "Add stock management feature"
+  206  git status
+  207  git push -u origin feature-stock
+  208  git checkout main
+  209  git checkout
+  210  git switch main
+  211  git brach -a
+  212  git branch -a
+  213  git log --oneline -3
+  214  git status
+  215  git switch -c main
+  216  git add config.txt
+  217  git commit -m "Add inventory configuration"
+  218  git push -u origin main
+  219  cd ~/inventory-submission
+  220  git branch -a
+  221  git status
+  222  git switch -c feature-reports
+  223  nano reports.py
+  224  git add reports.py
+  225  git commit -m "Add inventory reporting"
+  226  git switch main
+  227  git status
+  228  git switch feature-reports
+  229  git status
+  230  git switch main
+  231  git fetch origin
+  232  git pull origin main
+  233  git merge feature-reports
+  234  git status
+  235  git push
+  236  ls 
+  237  mkdir inventory-system
+  238  rm -r inventory-system
+  239  rm -rf inventory-system
+  240  ls
+  241  mkdir inventory-system
+  242  cd inventory-system
+  243  gh repo clone Alice-Brennan/inventory-system
+  244  ls
+  245  cd inventory-system
+  246  ls
+  247  cd ~
+  248  mkdir git-pract
+  249  cd git-pract
+  250  gh repo create git-pract --public
+  251  git remote -v
+  252  git init
+  253  git branch -m main
+  254  git status
+  255  git remote add origin git@github.com:Alice-in-AI/git-pract.git
+  256  git status
+  257  git remote -v
+  258  cd ~
+  259  cd inventory-system inventory-system
+  260  cd inventory-system/inventory-system
+  261  ls
+  262  cp app.py config.txt ~/git-pract
+  263  cd ~
+  264  cd git-pract
+  265  ls
+  266  git add . 
+  267  git commit -m "adding first 2 files"
+  268  git push -u origin main
+  269  git switch -c testing
+  270  cd ~/inventory-system/inventory-system
+  271  ls
+  272  cd ~/git-pract
+  273  cd ~/inventory-system/inventory-system
+  274  cp README.md ~/git-pract
+  275  git status
+  276  git switch testing
+  277  git checkout testing
+  278  cd ~/git-pract
+  279  git status
+  280  ls
+  281  git add README.md
+  282  git commit -m "Adding readme"
+  283  git push -u origin testing
+  284  nano config.txt
+  285  git status
+  286  git add config.txt
+  287  git commit -m "Adding modified txt"
+  288  git push -u origin testing
+  289  git checkout main
+  290  gh pr create --base main --head testing --title "Merge testing" --body "Add README and update config"
+  291  gh pr merge testing --merge
+  292  git pull
+  293  ls
+  294  cat config.txt
+  295  cd ~/inventory-system/inventory-system
+  296  git fetch
+  297  ls
+  298  git pull
+  299  ls
+  300  nano instructions.txt
+  301  cp instructions.txt ~/git-pract
+  302  cd ~/git-pract
+  303  ls
+  304  git status
+  305  git add instructions.txt
+  306  git commit -m "Adding instructions"
+  307  git push -u origin main
+  308  cd ~
+  309  ls
+  310  rm -rf lab9
+  311  mkdir lab99
+  312  cd lab99
+  313  gh repo create lab99 --public
+  314  gh label create EPIC
+  315  gh label list
+  316  git init
+  317  git branch -m main
+  318  git remote add origin https://github.com/Alice-in-AI/lab99.git
+  319  git status
+  320  gh label create EPIC
+  321  gh label list
+  322  gh issue create --title "create validate-data script" -- label enhancment --assignee "@me" --body "create validation script"
+  323  gh issue create --title "create validate-data scrip
+  324  gh issue create --title "create validate-data script" --label enhancement --assignee "@me" --body "create validation script"
+  325  cd lab99
+  326  ls
+  327  ls -l
+  328  ls
+  329  cd ~
+  330  ls
+  331  cd lab99
+  332  git status
+  333  python3 validate-data.py "Alice" "0871231223"
+  334  nano validate-data.py
+  335  cat validate-data.py
+  336  nano validate-data.py
+  337  python3 validate-data.py "Cinderalla" "0251234567"
+  338  python3 validate-data.py "CinderallaBella" "0214567895"
+  339  python3 validate-data.py "CinderallaBellaDonna" "0214567895"
+  340  gh issue create --title yaml test script
+  341  gh issue create --title "YAML test script" --label enhancement --assignee "@me" --body "Create github action"
+  342  gh issue list
+  343  nano testscript.yaml
+  344  mkdir -p .github/workflows
+  345  nano basictests.yml
+  346  ls
+  347  cd ~
+  348  ls
+  349  cd  lab99
+  350  ls
+  351  ls -a
+  352  ls .github
+  353  mv basictests.yml .github/workflows/
+  354  ls
+  355  ls .github/workflows
+  356  git add .
+  357  git commit -m "add validation script"
+  358  git push -u origin main
+  359  gh issue list
+  360  gh issue close 1
+  361  gh issue close 2
+  362  gh issue list state --closed
+  363  gh issue list --state closed
+  364  gh issue create --title "create project view" --label enhancement --assignee @me --body "Create and configure project table"
+  365  gh issue create --title "create test branch" --label enhancement --assignee @me --body "Modify validation script and workflow"
+  366  git switch -c test
+  367  nano validate-data.py
+  368  git add validate-data.py
+  369  git commit -m "modified validate file"
+  370  git push -u origin test
+  371  ls
+  372  cd .github/workflows
+  373  ls
+  374  nano basictests.yml
+  375  nano basictest.yml
+  376  nano basictests.yml
+  377  cd ..
+  378  git status
+  379  git add .
+  380  git commit -m "Update workflow for test branch"
+  381  git push 
+  382  git status
+  383  cd ~/lab99
+  384  cat .github/workflows/basictests.yml
+  385  nano .github/workflows/basictests.yml
+  386  git add .
+  387  git commit -m "Fix YAML workflow"
+  388  git push
+  389  python3 validate-data.py "Alexandra Elizabeth" "0831234567"
+  390  python3 validate-data.py "Alice" "0831234567"
+  391  python3 validate-data.py "Alice" "083123456789"
+  392  python3 validate-data.py "Alexandra Elizabeth" "0831234567"
+  393  cat .github/workflows/basictests.yml
+  394  nano .github/workflows/basictests.yml
+  395  git add .
+  396  git commit -m "Correct third test expectation"
+  397  git push
+  398  gh pr create --base main --head test --title "Merge test branch" --body "Update validation and workflow"
+  399  gh pr merge test --merge
+  400  git checkout main
+  401  git pull
+  402  git status
+  403  gh issue list
+  404  gh issue close 3
+  405  gh issue close 4
+  406  cd ~
+  407  ls
+  408  docker images
+  409  docker ps -a
+  410  openssl genpkey -algorithm RSA -out private.pem -pkeyopt rsa_keygen_bits:2048
+  411  openssl pkey -in private.pem -pubout -out public.pem
+  412  openssl pkey -in private.pem -text -noout
+  413  openssl req -new -x509 -key private.pem -out certificate.crt -days 365
+  414  openssl pkey -in private.pem -text -noout
+  415  openssl pkey -in private.pem -text -noout > RSA-Mathematics.txt
+  416  cat public.pem > RSA-Public-Key.txt
+  417  openssl x509 -in certificate.crt -text -noout > RSA-Certificate.txt
+  418  cloudshell download RSA-Mathematics.txt
+  419  openssl pkey -pubin -in public.pem -outform DER | openssl dgst -sha256
+  420  openssl x509 -in certificate.crt -noout -fingerprint -sha256
+  421  mkdir lab1111
+  422  cd lab1111
+  423  nano index.html
+  424  cat index.html
+  425  mkdir ./github.workflows
+  426  cd ./github.workflows
+  427  cd lab1111
+  428  ls
+  429  cd github.workflows
+  430  cd ~
+  431  cd lab11111
+  432  cd lab1111
+  433  ls
+  434  cp cicd.yml github.workflows
+  435  cd github.workflows
+  436  ls
+  437  nano cicd.yml
+  438  cd ..
+  439  mkdir -p .github/workflows
+  440  mv github.workflows/cicd.yml .github/workflows/
+  441  ls -a
+  442  ls .github/workflows
+  443  cat .github/workflows/cicd.yml
+  444  pws
+  445  pwd
+  446  ls -a
+  447  ls .github/workflows
+  448  git status
+  449  git init
+  450  git branch -m main
+  451  git remote add origin https://github.com/Alice-in-AI/lab1111.git
+  452  git status
+  453  ls .github/workflows
+  454  cat .github/workflows/cicd.yml
+  455  rm cicd.yml
+  456  rmdir github.workflows
+  457  ls -la github.workflows
+  458  rm -r github.workflows
+  459  git status
+  460  git add  .github/workflows/cicd.yml index.html
+  461  git commit -m "cicd v1"
+  462  git push -u origin main
+  463  cd lab1111
+  464  ls
+  465  nano index.html
+  466  git add index.html
+  467  git commit -m "cicd v2"
+  468  git push
+  469  nano index.html
+  470  git add index.html
+  471  git commit -m "cicd v3"
+  472  git push
+  473  mkdir lab999
+  474  rm lab999
+  475  rm-rf lab999
+  476  rm -rf lab999
+  477  mkdir lab99
+  478  mkdir lab9999
+  479  cd lab9999
+  480  git clone git@github.com:Alice-in-AI/lab9999.git
+  481  nano validate-data.sh
+  482  nano validate-data.py
+  483  python3 validate-data.py "Alison" "085123456789"
+  484  python3 validat
+  485  python3 validate-data.py "SuperDooperWhoop" "0123456987456321"
+  486  python3 validate-data.py "Alice" "0123456789"
+  487  ls
+  488  ls -a lab9999
+  489  git status
+  490  cd lab9999
+  491  ls
+  492  cd .
+  493  cd ..
+  494  mv basictests.yml validate-data.py lab9999/
+  495  ls
+  496  git status
+  497  git remote -v
+  498  cd lab9999
+  499  ls
+  500  git status
+  501  cd lab9999/lab9999
+  502  git status
+  503  mkdir -p .github/workflows
+  504  mv basictests.yml .github/workflows/
+  505  git add .
+  506  git commit -m "v1"
+  507  git push origin main
+  508  nano basictests.yml
+  509  cat basictests.yml
+  510  ls
+  511  cd .
+  512  cd ..
+  513  ls
+  514  cd lab9999
+  515  ls -a
+  516  ls .github/workflows
+  517  cat .github/workflows/basictests.yml
+  518  nano .github/workflows/basictests.yml
+  519  cat basictests.yml
+  520  cat .github/workflows/basictests.yml
+  521  nano .github/workflows/basictests.yml 
+  522  git status
+  523  git add .
+  524  git commit -m "updated yml for python"
+  525  git push origin main
+  526  nano .github/workflows/basictests.yml
+  527  git add .
+  528  git commit -m "Correced yml file"
+  529  git push
+  530  gh issue list
+  531  gh issue 1 close
+  532  gh issue close 1
+  533  gh issue close 2
+  534  gh issue close 3
+  535  git switch -c test
+  536  nano validate-data.py
+  537  git add .
+  538  git commit -m "Updated validate file "
+  539  git push -u origin test
+  540  nano .github/workflows/basictests.yml
+  541  git add .
+  542  git commit -m "updated test 3 output"
+  543  git push origin test
+  544  history > history.txt
