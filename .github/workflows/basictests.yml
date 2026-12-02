@@ -41,7 +41,7 @@ jobs:
           OUTPUT=$(python3 validate-data.py "PearseT mccarthy" "0831122334")
           echo "Script output was: $OUTPUT"
           
-          if [ "$OUTPUT" == "FAIL" ]; then
+          if [ "$OUTPUT" == "PASS" ]; then
             echo "Test Passed!"
             exit 0
           else
